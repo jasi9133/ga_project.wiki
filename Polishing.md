@@ -1,2 +1,0 @@
-# Methods 
-In this phase, Illumina reads were employed to refine the assembly, focusing on error correction and accuracy enhancement. The software tool Pilon was utilized for error correction and refinement of the assembly. 
