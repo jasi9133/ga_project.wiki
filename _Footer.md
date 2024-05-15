@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Welcome to the Genome Analysis project focused on uncovering the genetic mechanisms underlying oxytetracycline production in *Streptomyces rimosus*. Our objective is to conduct a comprehensive analysis of the *S. rimosus* genome to gain insights into the pathways and regulatory elements involved in antibiotic hyperproduction.
+Welcome to the Genome Analysis project focused on uncovering the genetic mechanisms underlying oxytetracycline production in *Streptomyces rimosus*. The objective of this project is to conduct an analysis of the *S. rimosus* genome to gain insights into the pathways and regulatory elements involved in antibiotic hyperproduction.
 
 ## Objectives
 
