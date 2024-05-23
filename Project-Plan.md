@@ -19,10 +19,6 @@ wild-type genome.
 ## 3. Timeline
 
 | Checkpoints | Tasks |
-|-------------|-------|
-| 28/3        | Project Setup |
-|             | - Create an UPPMAX account |
-|             | - Create a GitHub repository |
 |-------------|-------------------------------------|
 | 8/4         | Quality Control and Genome Assembly |
 |             | - Obtain raw Nanopore and Illumina sequencing data for hyperproducer *S. rimosus* (HP126) |
